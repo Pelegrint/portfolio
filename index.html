@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Iury Kassio, desenvolvedor front-end júnior em Curitiba: sites institucionais, landing pages e páginas com WhatsApp.">
+  <title>Iury Kassio — Desenvolvedor Front-End Júnior</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="#inicio">&lt;Iury<span>Kassio</span> /&gt;</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <p class="selo">Olá, eu sou o Iury 👋</p>
+      <h1>Eu crio <span class="digitando" id="digitando">sites institucionais</span><span class="cursor">|</span></h1>
+      <p class="subtitulo">Desenvolvedor front-end júnior em Curitiba/PR. Transformo a ideia do seu negócio em página rápida, bonita no celular e pronta para receber clientes pelo WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn" href="#projetos">Ver meus projetos</a>
+        <a class="btn btn-claro" href="https://github.com/Pelegrint" target="_blank" rel="noopener">Meu GitHub</a>
+      </div>
+      <ul class="habilidades">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>Git &amp; GitHub</li><li>Design responsivo</li>
+      </ul>
+    </section>
+
+    <section class="secao revelar" id="sobre">
+      <p class="selo">Sobre mim</p>
+      <h2>Da gestão de pessoas para a tecnologia</h2>
+      <p>Sou acadêmico de Gestão de Recursos Humanos e trabalho com operações e liderança de equipes. Essa vivência me ensinou a entender o que um negócio precisa de verdade — e agora aplico isso criando sites simples, diretos e que convertem visitante em conversa no WhatsApp.</p>
+      <p>Estudo desenvolvimento web por conta própria, com projetos publicados e código aberto no GitHub. Meu foco: entregar página limpa, rápida e fácil de manter, sem complicação para o cliente.</p>
+    </section>
+
+    <section class="secao secao-alt revelar" id="servicos">
+      <p class="selo">Serviços</p>
+      <h2>O que eu posso fazer por você</h2>
+      <div class="grade">
+        <article class="card"><span>🏢</span><h3>Site institucional</h3><p>Página completa do seu negócio: serviços, preços, depoimentos e botão de WhatsApp.</p></article>
+        <article class="card"><span>🚀</span><h3>Landing page</h3><p>Página focada em captação: formulário, contador, FAQ e chamada para ação.</p></article>
+        <article class="card"><span>📱</span><h3>Ajustes e responsividade</h3><p>Corrijo layout quebrado no celular e deixo sua página apresentável em qualquer tela.</p></article>
+        <article class="card"><span>🐍</span><h3>Automação simples em Python</h3><p>Scripts pequenos para organizar arquivos, planilhas e tarefas repetitivas.</p></article>
+      </div>
+    </section>
+
+    <section class="secao revelar" id="projetos">
+      <p class="selo">Projetos</p>
+      <h2>Trabalhos recentes</h2>
+      <div class="grade grade-2">
+        <article class="projeto">
+          <div class="projeto-emoji">💈</div>
+          <h3>Navalha &amp; Estilo — Barbearia</h3>
+          <p>Site institucional fictício com serviços, preços, depoimentos, FAQ e agendamento pelo WhatsApp.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <div class="projeto-links">
+            <a class="btn btn-pequeno" href="https://pelegrint.github.io/site-institucional-barbearia/" target="_blank" rel="noopener">Ver site</a>
+            <a class="btn btn-claro btn-pequeno" href="https://github.com/Pelegrint/site-institucional-barbearia" target="_blank" rel="noopener">Código</a>
+          </div>
+        </article>
+        <article class="projeto">
+          <div class="projeto-emoji">📊</div>
+          <h3>ExcelRH — Landing page de curso</h3>
+          <p>Landing page fictícia com contador regressivo, formulário validado e captação pelo WhatsApp.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <div class="projeto-links">
+            <a class="btn btn-pequeno" href="https://pelegrint.github.io/landing-page-excel-rh/" target="_blank" rel="noopener">Ver site</a>
+            <a class="btn btn-claro btn-pequeno" href="https://github.com/Pelegrint/landing-page-excel-rh" target="_blank" rel="noopener">Código</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao contato revelar" id="contato">
+      <p class="selo">Contato</p>
+      <h2>Vamos tirar sua página do papel?</h2>
+      <p>Me chama no GitHub ou monte sua mensagem abaixo. Respondo com prazo e valor fechados, sem surpresa.</p>
+      <form id="formContato" novalidate>
+        <label>Seu nome<input type="text" id="nome" placeholder="Como posso te chamar?"></label>
+        <label>O que você precisa?
+          <select id="tipo">
+            <option value="">Selecione…</option>
+            <option>Site institucional</option>
+            <option>Landing page</option>
+            <option>Ajuste em site existente</option>
+            <option>Automação em Python</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>Conte um pouco do projeto<textarea id="detalhes" rows="4" placeholder="Ex.: tenho uma loja e quero uma página com botão de WhatsApp"></textarea></label>
+        <p class="erro" id="erroForm" role="alert"></p>
+        <button class="btn" type="submit">Montar mensagem</button>
+        <p class="mensagem-pronta" id="mensagemPronta"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano"></span> Iury Kassio • Curitiba/PR</p>
+    <p>Feito com HTML5, CSS3 e JavaScript puro • <a href="https://github.com/Pelegrint" target="_blank" rel="noopener">github.com/Pelegrint</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
